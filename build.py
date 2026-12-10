@@ -192,6 +192,11 @@ footer{{color:var(--dim);font-size:.8rem;border-top:1px solid var(--line);paddin
   </div>
 
   <h2>Las 12 recomendaciones</h2>
+  <p style="background:#0d1117;border:1px solid #242c37;border-radius:10px;padding:12px 14px;font-size:.92rem">
+    ¿Busca carro chico de ciudad? Hay una página aparte con los cinco modelos que más preguntó:
+    <a href="chicos.html" style="color:#58a6ff"><b>Suzuki Alto, Kia Picanto, Kia Morning, Hyundai i10 / Grand i10 y Nissan March</b></a>
+    — 67 avisos revisados y 10 finalistas verificados.
+  </p>
   {''.join(cards)}
 
   <h2>Comparación rápida</h2>
