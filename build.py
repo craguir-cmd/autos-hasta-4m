@@ -197,6 +197,10 @@ footer{{color:var(--dim);font-size:.8rem;border-top:1px solid var(--line);paddin
     <a href="chicos.html" style="color:#58a6ff"><b>Suzuki Alto, Kia Picanto, Kia Morning, Hyundai i10 / Grand i10 y Nissan March</b></a>
     — 67 avisos revisados y 10 finalistas verificados.
   </p>
+  <p style="background:#0d1117;border:1px solid #242c37;border-radius:10px;padding:12px 14px;font-size:.92rem">
+    ¿Tiene hasta ₡5 millones? <a href="hasta5m.html" style="color:#58a6ff"><b>Lista completa hasta ₡5 000 000 ordenada por índice de recomendación</b></a>
+    — 2 605 anuncios barridos, 524 modelos rankeados, 20 verificados uno a uno.
+  </p>
   {''.join(cards)}
 
   <h2>Comparación rápida</h2>
