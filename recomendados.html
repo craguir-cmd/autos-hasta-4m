@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autos hasta ₡5 000 000 — ordenados por recomendación</title>
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#242c37;--txt:#e6edf3;--dim:#8b949e;
+--verde:#3fb950;--amarillo:#d29922;--gris:#6e7681;--azul:#58a6ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{padding:28px 18px 18px;background:linear-gradient(160deg,#101820,#0d1117 70%);border-bottom:1px solid var(--line)}
+h1{margin:0 0 6px;font-size:1.5rem;line-height:1.25}
+.sub{color:var(--dim);font-size:.92rem;margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+.stat b{display:block;font-size:1.12rem}
+.stat span{color:var(--dim);font-size:.7rem;text-transform:uppercase;letter-spacing:.04em}
+main{padding:16px 14px 60px;max-width:760px;margin:0 auto}
+h2{font-size:1.1rem;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gris);border-radius:12px;overflow:hidden;margin:0 0 16px;position:relative}
+.card.cVerde{border-left-color:var(--verde)} .card.cAmarillo{border-left-color:var(--amarillo)} .card.cGris{border-left-color:var(--gris)}
+.card img{width:100%;height:190px;object-fit:cover;display:block;background:#0b0f14}
+.rank{position:absolute;top:10px;left:10px;background:#0d1117dd;border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-weight:700;font-size:.85rem;display:flex;gap:6px;align-items:center}
+.rank span{color:var(--verde);font-size:.78rem}
+.body{padding:12px 14px 14px}
+h3{margin:0 0 10px;font-size:1.05rem}
+.datos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 10px}
+.datos div{background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:7px 8px}
+.datos b{display:block;font-size:.92rem} .datos span{color:var(--dim);font-size:.66rem;text-transform:uppercase}
+p{margin:0 0 8px;font-size:.92rem}
+.why{color:#c9d1d9} .ojo{color:#e0b0a8}
+.acciones{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{flex:1;min-width:130px;text-align:center;background:var(--azul);color:#04121f;font-weight:700;padding:11px;border-radius:9px;text-decoration:none;font-size:.9rem}
+.btn.ghost{background:transparent;color:var(--azul);border:1px solid var(--azul)}
+table{width:100%;border-collapse:collapse;font-size:.8rem;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:7px 5px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#0d1117;color:var(--dim);font-size:.68rem;text-transform:uppercase}
+td.n{text-align:right;white-space:nowrap}
+table a{color:var(--azul)}
+.box{background:#0d1117;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 12px}
+.box p{margin:0 0 7px;font-size:.9rem;color:#c9d1d9} .box p:last-child{margin:0}
+footer{color:var(--dim);font-size:.8rem;border-top:1px solid var(--line);padding-top:14px;margin-top:26px}
+footer a{color:var(--azul)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Autos hasta ₡5 000 000</h1>
+  <p class="sub">Ordenados por índice de recomendación, no por precio · 2 605 anuncios evaluados · corte 10 de diciembre de 2026</p>
+  <div class="stats">
+    <div class="stat"><b>2 605</b><span>avisos barridos</span></div>
+    <div class="stat"><b>1 430</b><span>candidatos</span></div>
+    <div class="stat"><b>1 078</b><span>con km usable</span></div>
+    <div class="stat"><b>524</b><span>modelos distintos</span></div>
+    <div class="stat"><b>20</b><span>verificados uno a uno</span></div>
+  </div>
+</header>
+<main>
+  <div class="box">
+    <p><b>Cómo se ordena.</b> Cada aviso recibe un índice de 0 a 100 con cuatro pesos: <b>30 %</b> kilómetros por año comparados con el promedio del mercado (12 500), <b>30 %</b> precio contra la mediana de ese mismo modelo y año, <b>15 %</b> antigüedad y <b>25 %</b> facilidad de mantener la marca en Costa Rica (red de repuestos y reventa).</p>
+    <p>Se descartaron avisos con menos del 62 % de la mediana de su modelo (señal de choque, motor abierto o precio de traspaso), los de kilometraje imposible y los modelos con falla crónica conocida: Captiva, Aveo, Optra, Corsa, Cruze, Trax, Fiesta automático, C3 y 301 automáticos. Esos pierden entre 8 y 25 puntos del índice.</p>
+    <p>El resultado: <b>524 modelos distintos</b> rankeados. Arriba están los 20 verificados uno por uno (precio y kilometraje confirmados en el anuncio el día del corte) y luego la tabla del 21 al 60 con enlace directo.</p>
+  </div>
+
+  <h2>Los 20 primeros</h2>
+  
+    <article class="card cVerde">
+      <div class="rank">#01<span>82.8</span></div>
+      <img src="fotos5/88590696.jpg" alt="Toyota COROLLA 2011 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Toyota COROLLA 2011 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 000 000</b><span>precio</span></div>
+          <div><b>2011</b><span>año</span></div>
+          <div><b>100 000</b><span>km</span></div>
+          <div><b>6 667</b><span>km/año</span></div>
+          <div><b>1800 cc</b><span>Automática</span></div>
+          <div><b>San</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 6 667 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Toyota COROLLA 2011 publicados (0.84×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> Automática de cuatro velocidades: sencilla y duradera, pero gasta 8 l/100 km. A los 100 000 km pida el cambio de aceite de caja.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=88590696" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:87066870">8706-6870</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cVerde">
+      <div class="rank">#02<span>82.3</span></div>
+      <img src="fotos5/74039617.jpg" alt="Nissan SENTRA 2016 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Nissan SENTRA 2016 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 500 000</b><span>precio</span></div>
+          <div><b>2016</b><span>año</span></div>
+          <div><b>90 262</b><span>km</span></div>
+          <div><b>9 026</b><span>km/año</span></div>
+          <div><b>1800 cc</b><span>Manual</span></div>
+          <div><b>Heredia</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 9 026 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Nissan SENTRA 2016 publicados (0.79×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> Soportes de motor y bujes delanteros son su punto débil. El 1.8 no baja de 8,5 l/100 km en ciudad.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=74039617" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:88136790">8813-6790</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cVerde">
+      <div class="rank">#03<span>80.9</span></div>
+      <img src="fotos5/90390246.jpg" alt="Kia RIO 2016 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Kia RIO 2016 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 500 000</b><span>precio</span></div>
+          <div><b>2016</b><span>año</span></div>
+          <div><b>105 000</b><span>km</span></div>
+          <div><b>10 500</b><span>km/año</span></div>
+          <div><b>1400 cc</b><span>Manual</span></div>
+          <div><b>Alajuela</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 10 500 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Kia RIO 2016 publicados (0.81×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> 105 000 km: revise embrague y el estado de los amortiguadores traseros. Es la versión de entrada, sin pantalla.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=90390246" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:87082225">8708-2225</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cVerde">
+      <div class="rank">#04<span>78.4</span></div>
+      <img src="fotos5/20831072.jpg" alt="Suzuki CIAZ 2017 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Suzuki CIAZ 2017 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 600 000</b><span>precio</span></div>
+          <div><b>2017</b><span>año</span></div>
+          <div><b>90 000</b><span>km</span></div>
+          <div><b>10 000</b><span>km/año</span></div>
+          <div><b>1400 cc</b><span>Manual</span></div>
+          <div><b>Alajuela</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 10 000 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Suzuki CIAZ 2017 publicados (0.89×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> Se vendió poco: la reventa es más lenta. Verifique que el aire enfríe bien, es lo que más se repara.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=20831072" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:88717038">8871-7038</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cVerde">
+      <div class="rank">#05<span>78.3</span></div>
+      <img src="fotos5/7832970.jpg" alt="Nissan MARCH 2014 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Nissan MARCH 2014 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 200 000</b><span>precio</span></div>
+          <div><b>2014</b><span>año</span></div>
+          <div><b>107 836</b><span>km</span></div>
+          <div><b>8 986</b><span>km/año</span></div>
+          <div><b>1600 cc</b><span>Manual</span></div>
+          <div><b>Heredia</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 8 986 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Nissan MARCH 2014 publicados (0.83×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> 1.6 de 106 hp: 8,5 l/100 km en ciudad. Con más de 100 000 km, revise embrague y rótulas.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=7832970" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:88430456">8843-0456</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cVerde">
+      <div class="rank">#06<span>78.3</span></div>
+      <img src="fotos5/98063235.jpg" alt="Suzuki SX4 2015 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Suzuki SX4 2015 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 700 000</b><span>precio</span></div>
+          <div><b>2015</b><span>año</span></div>
+          <div><b>130 500</b><span>km</span></div>
+          <div><b>11 864</b><span>km/año</span></div>
+          <div><b>1600 cc</b><span>Automática</span></div>
+          <div><b>Cartago</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 11 864 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Suzuki SX4 2015 publicados (0.82×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> Automática de cuatro velocidades y tracción delantera. 130 500 km: revisar caja y suspensión trasera.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=98063235" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:83088933">8308-8933</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cVerde">
+      <div class="rank">#07<span>78.2</span></div>
+      <img src="fotos5/67480993.jpg" alt="Toyota YARIS 2009 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Toyota YARIS 2009 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 200 000</b><span>precio</span></div>
+          <div><b>2009</b><span>año</span></div>
+          <div><b>173 000</b><span>km</span></div>
+          <div><b>10 176</b><span>km/año</span></div>
+          <div><b>1491 cc</b><span>Manual</span></div>
+          <div><b>Guanacaste</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 10 176 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Toyota YARIS 2009 publicados (0.78×). Estado declarado: Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> 173 000 km y 17 años: el motor aguanta, el resto (bujes, mangueras, sensores) está en edad de cambio. Sin control de estabilidad.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=67480993" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:84114161">8411-4161</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cAmarillo">
+      <div class="rank">#08<span>78.2</span></div>
+      <img src="fotos5/43916957.jpg" alt="Nissan MARCH 2017 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Nissan MARCH 2017 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 250 000</b><span>precio</span></div>
+          <div><b>2017</b><span>año</span></div>
+          <div><b>110 000</b><span>km</span></div>
+          <div><b>12 222</b><span>km/año</span></div>
+          <div><b>1600 cc</b><span>Manual</span></div>
+          <div><b>Cartago</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 12 222 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Nissan MARCH 2017 publicados (0.72×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> 1.6 de 106 hp: 8,5 l/100 km en ciudad. Con más de 100 000 km, revise embrague y rótulas.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=43916957" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:88234276">8823-4276</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cAmarillo">
+      <div class="rank">#09<span>78.1</span></div>
+      <img src="fotos5/7455799.jpg" alt="Kia PICANTO 2017 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Kia PICANTO 2017 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 057 000</b><span>precio</span></div>
+          <div><b>2017</b><span>año</span></div>
+          <div><b>54 000</b><span>km</span></div>
+          <div><b>6 000</b><span>km/año</span></div>
+          <div><b>1200 cc</b><span>Automática</span></div>
+          <div><b>San</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 6 000 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Kia PICANTO 2017 publicados (0.97×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> Automático de cuatro velocidades con 54 000 km: la mejor combinación del grupo chico. Maletero de 200 litros.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=7455799" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:22990852">2299-0852</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cAmarillo">
+      <div class="rank">#10<span>78.1</span></div>
+      <img src="fotos5/22849476.jpg" alt="Hyundai ELANTRA 2017 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Hyundai ELANTRA 2017 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 500 000</b><span>precio</span></div>
+          <div><b>2017</b><span>año</span></div>
+          <div><b>72 000</b><span>km</span></div>
+          <div><b>8 000</b><span>km/año</span></div>
+          <div><b>2000 cc</b><span>Automática</span></div>
+          <div><b>Cartago</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 8 000 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Hyundai ELANTRA 2017 publicados (0.92×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> 1.8 automático de 2013: revisar caja (aceite cada 90 000 km) y soportes. Buen espacio para el precio.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=22849476" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:72179988">7217-9988</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cAmarillo">
+      <div class="rank">#11<span>78.0</span></div>
+      <img src="fotos5/71443978.jpg" alt="Nissan VERSA 2017 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Nissan VERSA 2017 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 000 000</b><span>precio</span></div>
+          <div><b>2017</b><span>año</span></div>
+          <div><b>56 000</b><span>km</span></div>
+          <div><b>6 222</b><span>km/año</span></div>
+          <div><b>1500 cc</b><span>Manual</span></div>
+          <div><b>Heredia</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 6 222 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Nissan VERSA 2017 publicados (0.94×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> Automático: es la versión con caja de cuatro velocidades, no CVT. Confirmarlo antes de pagar.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=71443978" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:89220868">8922-0868</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cAmarillo">
+      <div class="rank">#12<span>77.8</span></div>
+      <img src="fotos5/90660501.jpg" alt="Mazda 3 2013 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Mazda 3 2013 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 950 000</b><span>precio</span></div>
+          <div><b>2013</b><span>año</span></div>
+          <div><b>65 500</b><span>km</span></div>
+          <div><b>5 038</b><span>km/año</span></div>
+          <div><b>1600 cc</b><span>Manual</span></div>
+          <div><b>Cartago</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 5 038 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Mazda 3 2013 publicados (0.93×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> 65 500 km en 13 años es kilometraje bajo y creíble. Repuestos Mazda más caros que Kia o Suzuki; verifique óxido en los pasos de rueda.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=90660501" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:83538040">8353-8040</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cAmarillo">
+      <div class="rank">#13<span>77.7</span></div>
+      <img src="fotos5/9068609.jpg" alt="Suzuki IGNIS 2018 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Suzuki IGNIS 2018 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 830 000</b><span>precio</span></div>
+          <div><b>2018</b><span>año</span></div>
+          <div><b>55 770</b><span>km</span></div>
+          <div><b>6 971</b><span>km/año</span></div>
+          <div><b>1200 cc</b><span>Manual</span></div>
+          <div><b>San</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 6 971 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Suzuki IGNIS 2018 publicados (0.99×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> Casi 4,9 millones: está en el techo del presupuesto. Micro-SUV con 180 mm al piso y 5,1 l/100 km reales.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=9068609" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:84090707">8409-0707</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cAmarillo">
+      <div class="rank">#14<span>77.6</span></div>
+      <img src="fotos5/63350012.jpg" alt="Hyundai ELANTRA 2013 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Hyundai ELANTRA 2013 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 000 000</b><span>precio</span></div>
+          <div><b>2013</b><span>año</span></div>
+          <div><b>73 500</b><span>km</span></div>
+          <div><b>5 654</b><span>km/año</span></div>
+          <div><b>1800 cc</b><span>Automática</span></div>
+          <div><b>San</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 5 654 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Hyundai ELANTRA 2013 publicados (0.92×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> 1.8 automático de 2013: revisar caja (aceite cada 90 000 km) y soportes. Buen espacio para el precio.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=63350012" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:87232196">8723-2196</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cGris">
+      <div class="rank">#15<span>77.5</span></div>
+      <img src="fotos5/33364435.jpg" alt="Chevrolet SPARK 2014 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Chevrolet SPARK 2014 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡2 850 000</b><span>precio</span></div>
+          <div><b>2014</b><span>año</span></div>
+          <div><b>92 000</b><span>km</span></div>
+          <div><b>7 667</b><span>km/año</span></div>
+          <div><b>1000 cc</b><span>Manual</span></div>
+          <div><b>Alajuela</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 7 667 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Chevrolet SPARK 2014 publicados (0.79×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> 1.0 de 2014: solo para ciudad. A 2,85 millones deja margen para marchamo y taller. Sin airbags de cortina.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=33364435" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:63280265">6328-0265</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cGris">
+      <div class="rank">#16<span>77.5</span></div>
+      <img src="fotos5/42198655.jpg" alt="Kia MORNING 2015 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Kia MORNING 2015 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 800 000</b><span>precio</span></div>
+          <div><b>2015</b><span>año</span></div>
+          <div><b>64 380</b><span>km</span></div>
+          <div><b>5 853</b><span>km/año</span></div>
+          <div><b>1000 cc</b><span>Automática</span></div>
+          <div><b>San</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 5 853 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Kia MORNING 2015 publicados (0.95×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> La caja automática de cuatro velocidades más confiable del barrido chico. Tres cilindros: no es para carretera cargada.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=42198655" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:87148420">8714-8420</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cGris">
+      <div class="rank">#17<span>77.2</span></div>
+      <img src="fotos5/64420307.jpg" alt="Suzuki ALTO 2020 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Suzuki ALTO 2020 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 700 000</b><span>precio</span></div>
+          <div><b>2020</b><span>año</span></div>
+          <div><b>40 000</b><span>km</span></div>
+          <div><b>6 667</b><span>km/año</span></div>
+          <div><b>800 cc</b><span>Manual</span></div>
+          <div><b>San</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 6 667 km al año contra el promedio del mercado de 12 500, y precio en línea con de la mediana de los Suzuki ALTO 2020 publicados (1.03×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> 800 cc y 47 hp: imbatible en ciudad (5 l/100 km), sufre en carretera con carga. Maletero de 177 litros.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=64420307" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:88275717">8827-5717</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cGris">
+      <div class="rank">#18<span>77.2</span></div>
+      <img src="fotos5/10352522.jpg" alt="Toyota YARIS SPORT 2010 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Toyota YARIS SPORT 2010 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡3 900 000</b><span>precio</span></div>
+          <div><b>2010</b><span>año</span></div>
+          <div><b>125 000</b><span>km</span></div>
+          <div><b>7 812</b><span>km/año</span></div>
+          <div><b>1500 cc</b><span>Automática</span></div>
+          <div><b>San</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 7 812 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Toyota YARIS SPORT 2010 publicados (0.88×). Estado declarado: Muy Bueno.</p>
+        <p class="ojo"><b>Ojo con.</b> 173 000 km y 17 años: el motor aguanta, el resto (bujes, mangueras, sensores) está en edad de cambio. Sin control de estabilidad.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=10352522" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:83995638">8399-5638</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cGris">
+      <div class="rank">#19<span>76.8</span></div>
+      <img src="fotos5/50582302.jpg" alt="Nissan VERSA 2015 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Nissan VERSA 2015 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 000 000</b><span>precio</span></div>
+          <div><b>2015</b><span>año</span></div>
+          <div><b>95 000</b><span>km</span></div>
+          <div><b>8 636</b><span>km/año</span></div>
+          <div><b>1600 cc</b><span>Automática</span></div>
+          <div><b>Heredia</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 8 636 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Nissan VERSA 2015 publicados (0.87×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> Automático: es la versión con caja de cuatro velocidades, no CVT. Confirmarlo antes de pagar.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=50582302" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:83407638">8340-7638</a>
+        </div>
+      </div>
+    </article>
+    <article class="card cGris">
+      <div class="rank">#20<span>76.3</span></div>
+      <img src="fotos5/60110317.jpg" alt="Kia MORNING 2014 • 5 Pas." loading="lazy">
+      <div class="body">
+        <h3>Kia MORNING 2014 · 5 Pas.</h3>
+        <div class="datos">
+          <div><b>₡4 250 000</b><span>precio</span></div>
+          <div><b>2014</b><span>año</span></div>
+          <div><b>69 000</b><span>km</span></div>
+          <div><b>5 750</b><span>km/año</span></div>
+          <div><b>1000 cc</b><span>Automática</span></div>
+          <div><b>Cartago</b><span>provincia</span></div>
+        </div>
+        <p class="why"><b>Por qué está acá.</b> 5 750 km al año contra el promedio del mercado de 12 500, y precio por debajo de la mediana de los Kia MORNING 2014 publicados (0.96×). Estado declarado: Excelente.</p>
+        <p class="ojo"><b>Ojo con.</b> La caja automática de cuatro velocidades más confiable del barrido chico. Tres cilindros: no es para carretera cargada.</p>
+        <div class="acciones">
+          <a class="btn" href="https://crautos.com/autosusados/cardetail.cfm?c=60110317" target="_blank" rel="noopener">Ver el anuncio</a>
+          <a class="btn ghost" href="tel:70185428">7018-5428</a>
+        </div>
+      </div>
+    </article>
+
+  <h2>Del 21 al 60</h2>
+  <table>
+    <thead><tr><th>#</th><th>Modelo</th><th>Precio</th><th>Km</th><th>Km/año</th><th>Caja</th><th>Índice</th><th></th></tr></thead>
+    <tbody><tr><td class='n'>21</td><td>Renault SANDERO STEPWAY 2019</td><td class='n'>₡3 390 000</td><td class='n'>65 000</td><td class='n'>9 286</td><td>Manual</td><td class='n'>76.2</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=32169329' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>22</td><td>Hyundai ACCENT 2014</td><td class='n'>₡3 750 000</td><td class='n'>115 000</td><td class='n'>9 583</td><td>Manual</td><td class='n'>76.0</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=76343712' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>23</td><td>Nissan TIIDA 2015</td><td class='n'>₡3 700 000</td><td class='n'>120 000</td><td class='n'>10 909</td><td>Manual</td><td class='n'>75.9</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=25456769' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>24</td><td>Suzuki IGNIS GLX 2018</td><td class='n'>₡4 900 000</td><td class='n'>60 000</td><td class='n'>7 500</td><td>Manual</td><td class='n'>75.9</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=8233810' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>25</td><td>Suzuki ALTO 2018</td><td class='n'>₡4 000 000</td><td class='n'>60 500</td><td class='n'>7 562</td><td>Manual</td><td class='n'>75.8</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=21020814' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>26</td><td>Hyundai ACCENT BLUE 2017</td><td class='n'>₡4 900 000</td><td class='n'>46 000</td><td class='n'>5 111</td><td>Automática</td><td class='n'>75.7</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=91983961' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>27</td><td>Nissan MARCH 2012</td><td class='n'>₡2 250 000</td><td class='n'>152 000</td><td class='n'>10 857</td><td>Manual</td><td class='n'>75.5</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=71440089' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>28</td><td>Hyundai TUCSON GL 2009</td><td class='n'>₡3 000 000</td><td class='n'>171 000</td><td class='n'>10 059</td><td>Automática</td><td class='n'>75.4</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=78280088' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>29</td><td>Nissan TIIDA 2009</td><td class='n'>₡2 500 000</td><td class='n'>155 000</td><td class='n'>9 118</td><td>Manual</td><td class='n'>75.3</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=22619139' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>30</td><td>Nissan VERSA 2016</td><td class='n'>₡3 750 000</td><td class='n'>95 000</td><td class='n'>9 500</td><td>Automática</td><td class='n'>75.2</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=14992529' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>31</td><td>Suzuki BALENO GL 2017</td><td class='n'>₡4 000 000</td><td class='n'>94 000</td><td class='n'>10 444</td><td>Manual</td><td class='n'>75.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=98948377' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>32</td><td>Hyundai TUCSON 2010</td><td class='n'>₡4 000 000</td><td class='n'>150 000</td><td class='n'>9 375</td><td>Automática</td><td class='n'>75.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=97721407' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>33</td><td>Suzuki SX4 2013</td><td class='n'>₡4 200 000</td><td class='n'>60 000</td><td class='n'>4 615</td><td>Manual</td><td class='n'>75.0</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=83749276' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>34</td><td>Toyota YARIS 2012</td><td class='n'>₡4 250 000</td><td class='n'>130 000</td><td class='n'>9 286</td><td>Manual</td><td class='n'>75.0</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=48532042' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>35</td><td>Nissan VERSA 2014</td><td class='n'>₡3 500 000</td><td class='n'>128 000</td><td class='n'>10 667</td><td>Automática</td><td class='n'>74.8</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=96211721' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>36</td><td>Hyundai ACCENT 2016</td><td class='n'>₡4 100 000</td><td class='n'>116 000</td><td class='n'>11 600</td><td>Automática</td><td class='n'>74.8</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=13563669' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>37</td><td>Toyota YARIS 2010</td><td class='n'>₡3 800 000</td><td class='n'>166 000</td><td class='n'>10 375</td><td>Manual</td><td class='n'>74.7</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=68648257' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>38</td><td>Suzuki CELERIO 2018</td><td class='n'>₡3 650 000</td><td class='n'>93 500</td><td class='n'>11 688</td><td>Manual</td><td class='n'>74.5</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=23257815' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>39</td><td>Nissan SENTRA 2015</td><td class='n'>₡4 000 000</td><td class='n'>120 000</td><td class='n'>10 909</td><td>Automática</td><td class='n'>74.5</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=95772527' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>40</td><td>Hyundai ACCENT 2012</td><td class='n'>₡3 000 000</td><td class='n'>176 000</td><td class='n'>12 571</td><td>Automática</td><td class='n'>74.3</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=74066455' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>41</td><td>Suzuki SWIFT DZIRE 2013</td><td class='n'>₡2 700 000</td><td class='n'>185 000</td><td class='n'>14 231</td><td>Automática</td><td class='n'>74.2</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=56818511' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>42</td><td>Kia SPORTAGE 2009</td><td class='n'>₡3 300 000</td><td class='n'>183 000</td><td class='n'>10 765</td><td>Manual</td><td class='n'>74.2</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=14904724' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>43</td><td>Kia SORENTO 2011</td><td class='n'>₡3 680 000</td><td class='n'>180 415</td><td class='n'>12 028</td><td>Automática</td><td class='n'>74.2</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=92389622' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>44</td><td>Hyundai ELANTRA 2011</td><td class='n'>₡2 900 000</td><td class='n'>177 991</td><td class='n'>11 866</td><td>Automática</td><td class='n'>74.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=77008959' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>45</td><td>Kia PICANTO 2015</td><td class='n'>₡3 300 000</td><td class='n'>158 000</td><td class='n'>14 364</td><td>Manual</td><td class='n'>74.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=1831999' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>46</td><td>Suzuki SWIFT 2016</td><td class='n'>₡4 350 000</td><td class='n'>74 000</td><td class='n'>7 400</td><td>Manual</td><td class='n'>74.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=63893568' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>47</td><td>Suzuki DZIRE 2018</td><td class='n'>₡4 100 000</td><td class='n'>78 000</td><td class='n'>9 750</td><td>Manual</td><td class='n'>74.0</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=19644510' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>48</td><td>Kia PICANTO 2018</td><td class='n'>₡4 250 000</td><td class='n'>74 100</td><td class='n'>9 262</td><td>Manual</td><td class='n'>73.9</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=11806267' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>49</td><td>Suzuki SWIFT 2017</td><td class='n'>₡4 150 000</td><td class='n'>73 920</td><td class='n'>8 213</td><td>Manual</td><td class='n'>73.8</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=14862829' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>50</td><td>Mitsubishi LANCER GLX 2013</td><td class='n'>₡3 350 000</td><td class='n'>89 500</td><td class='n'>6 885</td><td>Manual</td><td class='n'>73.7</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=89680208' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>51</td><td>Suzuki SX4 2014</td><td class='n'>₡4 450 000</td><td class='n'>88 859</td><td class='n'>7 405</td><td>Manual</td><td class='n'>73.6</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=92238076' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>52</td><td>Hyundai I10 2017</td><td class='n'>₡3 800 000</td><td class='n'>98 000</td><td class='n'>10 889</td><td>Manual</td><td class='n'>73.5</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=29293312' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>53</td><td>Hyundai GRAND I10 2016</td><td class='n'>₡4 200 000</td><td class='n'>68 300</td><td class='n'>6 830</td><td>Manual</td><td class='n'>73.5</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=15348718' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>54</td><td>Hyundai ACCENT BLUE 2013</td><td class='n'>₡3 900 000</td><td class='n'>108 000</td><td class='n'>8 308</td><td>Manual</td><td class='n'>73.2</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=39692049' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>55</td><td>Hyundai GRAND I10 2017</td><td class='n'>₡4 500 000</td><td class='n'>93 092</td><td class='n'>10 344</td><td>Manual</td><td class='n'>73.2</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=35118937' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>56</td><td>Kia RIO 2017</td><td class='n'>₡3 829 000</td><td class='n'>128 000</td><td class='n'>14 222</td><td>Automática</td><td class='n'>73.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=6493807' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>57</td><td>Kia RIO 2014</td><td class='n'>₡3 950 000</td><td class='n'>107 000</td><td class='n'>8 917</td><td>Automática</td><td class='n'>73.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=41593865' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>58</td><td>Nissan VERSA 2018</td><td class='n'>₡4 500 000</td><td class='n'>73 500</td><td class='n'>9 188</td><td>Automática</td><td class='n'>73.1</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=27681192' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>59</td><td>Suzuki CELERIO 2019</td><td class='n'>₡4 800 000</td><td class='n'>52 000</td><td class='n'>7 429</td><td>Manual</td><td class='n'>73.0</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=21649560' target='_blank' rel='noopener'>abrir</a></td></tr><tr><td class='n'>60</td><td>Suzuki IGNIS 2017</td><td class='n'>₡4 300 000</td><td class='n'>87 797</td><td class='n'>9 755</td><td>Manual</td><td class='n'>72.9</td><td><a href='https://crautos.com/autosusados/cardetail.cfm?c=15427003' target='_blank' rel='noopener'>abrir</a></td></tr></tbody>
+  </table>
+
+  <h2>Lo que este orden no le dice</h2>
+  <div class="box">
+    <p>El índice premia kilometraje bajo, precio por debajo del mercado y marcas con repuestos. <b>No mide el estado real de cada unidad</b>: dos carros idénticos pueden estar a 20 puntos de distancia según cómo los trató el dueño. Tampoco mide el equipo de seguridad, que importa más que el precio: un auto de 2016 con control de estabilidad protege más que un 2011 sin él, aunque el índice los ponga cerca.</p>
+    <p>Y no mide lo obvio: si el carro le gusta. Un March 1.6 y un Yaris 2009 pueden empatar en índice y no se parecen en nada al manejarlos. Use la lista para reducir de 2 605 a 10, y después maneje esos diez.</p>
+  </div>
+
+  <footer>
+    Precios y kilometrajes tomados de crautos.com el 10 de diciembre de 2026. Kilometrajes declarados por el vendedor, sin verificar contra RITEVE. Enlaces y teléfonos llevan al aviso original.
+    <br><a href="index.html">Lista general hasta ₡4 M</a> · <a href="chicos.html">City cars: Alto, Picanto, Morning, i10, March</a>
+  </footer>
+</main>
+</body>
+</html>
