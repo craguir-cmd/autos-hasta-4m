@@ -118,7 +118,7 @@ footer a{{color:var(--azul)}}
 <main>
 
 <div class="box">
-  <p><b>Qué busqué:</b> el mismo tipo de carro que el Trax — subcompacto, 5 puertas, posición alta, tracción delantera. Revisé 118 avisos de 19 modelos (Trax, Tracker, EcoSport, Kicks, Duster, Captur, Soul, Vitara, SX4, ASX, 2008, T-Cross, C-HR, Juke, Renegade, ZS, Tiggo, S2, S3) y quedaron 47 con año 2011+ y precio bajo ₡5 M.</p>
+  <p><b>Qué busqué:</b> el mismo tipo de carro que el Trax — subcompacto, 5 puertas, posición alta, tracción delantera. Revisé 118 avisos de 19 modelos (Trax, Tracker, EcoSport, Kicks, Duster, Captur, Soul, Vitara, SX4, ASX, 2008, T-Cross, C-HR, Juke, Renegade, ZS, Tiggo, S2, S3) y quedaron 47 con año 2011+ y precio bajo ₡5 M. Después verifiqué aparte Honda HR-V y CR-V, Mazda CX-3 y CX-5, Kia Niro, Fiat 500X y Haval: de todo eso, bajo ₡5 M solo existe CR-V de 1998 a 2008 y un Haval M2 2014 (₡3 100 000, 98 000 km, reventa prácticamente nula). No hay HR-V, ni CX-3, ni CX-5, ni Niro en presupuesto.</p>
   <p><b>Cómo se ordena:</b> confiabilidad y costo de mantenimiento 30 % · km por año 20 % · precio contra la mediana de su modelo y año 20 % · antigüedad 10 % · liquidez de reventa 10 % · economía de combustible 10 %. Penalización extra por diésel, turbo y 4x4, que encarecen el mantenimiento.</p>
   <p><b>El dato primero:</b> en este segmento, hasta ₡5 M, lo que hay son carros de 2012 a 2019 con kilometrajes reales de 10 000 a 15 000 al año. No hay SUV nuevo, ni seminuevo bueno, por debajo de ₡5 M. Lo que existe es esto, y hay que escoger bien.</p>
 </div>
@@ -134,7 +134,7 @@ footer a{{color:var(--azul)}}
 
 <h3>Los SUV «grandes» que caben en ₡5 M: no</h3>
 <div class="box">
-  <p>Busqué también Tucson, Sportage, RAV4, CR-V, Qashqai, Tiguan y Outlander por debajo de ₡5 M. Lo que aparece: Tucson 2006 desde ₡1,8 M, Sportage de 1993 a 1999, RAV4 de 1997–1998, Outlander 2003–2006, Qashqai 2009–2012 a ₡4,1 M y Tiguan 2010–2015 a ₡3,9–4 M.</p>
+  <p>Busqué también Tucson, Sportage, RAV4, CR-V, Qashqai, Tiguan y Outlander por debajo de ₡5 M. Lo que aparece: Tucson 2006 desde ₡1,8 M, Sportage de 1993 a 1999, RAV4 de 1997–1998, Outlander 2003–2006, Qashqai 2009–2012 a ₡4,1 M, Tiguan 2010–2015 a ₡3,9–4 M y CR-V de 1998 a 2008 (desde ₡2,3 M, con 130 000 a 350 000 km).</p>
   <p>Son carros de 10 a 30 años, con consumo de 10–13 l/100 km y repuestos de importación. Un Tucson 2006 a ₡2 M no es más carro que el Soul 2013 a ₡3,25 M: es más viejo, más caro de mantener y más difícil de vender. Por eso no entran.</p>
 </div>
 
