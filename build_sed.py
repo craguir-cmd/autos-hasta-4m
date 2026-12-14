@@ -117,7 +117,7 @@ footer a{{color:var(--azul)}}
 <body>
 <header>
   <h1>Sedanes hasta ₡5 000 000</h1>
-  <p class="sub">423 avisos de sedán, año 2011 o más nuevo, de todas las marcas · 326 evaluables · verificado el 13 de diciembre de 2026</p>
+  <p class="sub">423 avisos de sedán + 4 Ford verificados aparte, año 2011 o más nuevo · 326 evaluables · verificado el 13 de diciembre de 2026</p>
 </header>
 <main>
 
@@ -132,6 +132,17 @@ footer a{{color:var(--azul)}}
 
 <h3>De ₡4 a ₡5 000 000</h3>
 {lift(B)}
+
+<h3>El caso Ford: 4 sedanes que sí existen</h3>
+<div class="box no">
+  <p>En la primera pasada Ford salió en cero por un fallo de la consulta, así que lo revisé aparte. Sí hay cuatro sedanes Ford 2011+ bajo ₡5 M, y ninguno entra en la lista por una razón concreta: <b>los tres automáticos usan la caja PowerShift (DPS6), la transmisión de doble embrague en seco más problemática que se vendió en Costa Rica</b> — tirones, sobrecalentamiento y embragues a los 80 000 km, con reparaciones de ₡700 mil a ₡1,2 millones.</p>
+  <ul>
+    <li><b>Ford Figo 2018 AT · ₡4 000 000 · 105 270 km</b> — PowerShift. No. <a href="https://crautos.com/autosusados/cardetail.cfm?c=5760199" target="_blank" rel="noopener">ver</a></li>
+    <li><b>Ford Figo 2017 AT · ₡4 000 000 · 72 650 km</b> — PowerShift, y aun así al mismo precio que el 2018 con más km. No. <a href="https://crautos.com/autosusados/cardetail.cfm?c=75077568" target="_blank" rel="noopener">ver</a></li>
+    <li><b>Ford Focus SE 2016 AT · ₡5 000 000 · 43 000 km</b> — el mejor kilometraje de todos los Ford y aun así PowerShift. Solo con garantía escrita de cambio de embragues. <a href="https://crautos.com/autosusados/cardetail.cfm?c=47930342" target="_blank" rel="noopener">ver</a></li>
+    <li><b>Ford Figo 2016 mecánico · ₡3 300 000 · 100 000 km</b> — el único sin PowerShift, y el único que se puede considerar si le gusta el Figo. Estado declarado «Muy Bueno». <a href="https://crautos.com/autosusados/cardetail.cfm?c=43559412" target="_blank" rel="noopener">ver</a></li>
+  </ul>
+</div>
 
 <h3>Con reserva o descartados</h3>
 <div class="box no"><ul>{xrows}</ul></div>
